@@ -1,0 +1,38 @@
+# ------------------
+# Python (backend)
+# ------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+.env
+.venv/
+env/
+venv/
+.idea/
+.vscode/
+.DS_Store
+
+# ------------------
+# Node.js (frontend)
+# ------------------
+node_modules/
+dist/
+build/
+.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-lock.yaml
+
+# ------------------
+# OS Files
+# ------------------
+Thumbs.db
+.DS_Store
